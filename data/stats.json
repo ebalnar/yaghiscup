@@ -1,7 +1,7 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-11-29T19:38:37.333033+00:00",
-  "completedThrough": 0,
+  "updatedAt": "2026-12-01T00:32:02.014247+00:00",
+  "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
       "W": [
@@ -537,10 +537,10 @@
         },
         {
           "goals": 1.0,
-          "assists": 2.0,
+          "assists": 3.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 8.0
+          "hits": 9.0
         },
         {},
         {},
@@ -600,7 +600,7 @@
           "assists": 0.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 16.0
+          "hits": 17.0
         },
         {},
         {},
@@ -954,8 +954,8 @@
           "hits": 2.0
         },
         {
-          "goals": 2.0,
-          "assists": 2.0,
+          "goals": 3.0,
+          "assists": 3.0,
           "ppp": 0.0,
           "gwg": 0.0,
           "hits": 7.0
