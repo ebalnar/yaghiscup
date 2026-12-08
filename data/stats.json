@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-08T00:54:44.863505+00:00",
+  "updatedAt": "2026-12-08T22:43:02.557846+00:00",
   "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
@@ -275,7 +275,7 @@
           "assists": 1.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 1.0
+          "hits": 2.0
         },
         {},
         {},
@@ -307,9 +307,9 @@
           "hits": 17.0
         },
         {
-          "goals": 2.0,
-          "assists": 5.0,
-          "ppp": 3.0,
+          "goals": 3.0,
+          "assists": 6.0,
+          "ppp": 5.0,
           "gwg": 1.0,
           "hits": 1.0
         },
@@ -360,21 +360,31 @@
       "team": "Murman Advantage",
       "position": "D",
       "name": "Carter Yakemchuk",
-      "nhlTeam": "",
-      "id": null,
-      "unresolved": true,
+      "nhlTeam": "OTT",
+      "id": 8484759,
+      "unresolved": false,
       "months": [
-        {},
-        {},
+        {
+          "goals": 1.0,
+          "assists": 2.0,
+          "ppp": 2.0,
+          "gwg": 1.0,
+          "hits": 1.0
+        },
+        {
+          "goals": 0.0,
+          "assists": 0.0,
+          "ppp": 0.0,
+          "gwg": 0.0,
+          "hits": 0.0
+        },
         {},
         {},
         {},
         {},
         {}
       ],
-      "issues": [
-        "NHL player ID not resolved; add an ID to player-ids.json"
-      ]
+      "issues": []
     },
     {
       "team": "Murman Advantage",
@@ -560,11 +570,11 @@
           "hits": 15.0
         },
         {
-          "goals": 1.0,
-          "assists": 2.0,
-          "ppp": 1.0,
+          "goals": 2.0,
+          "assists": 3.0,
+          "ppp": 3.0,
           "gwg": 0.0,
-          "hits": 4.0
+          "hits": 5.0
         },
         {},
         {},
@@ -1205,7 +1215,6 @@
     }
   ],
   "missing": [
-    "Carter Yakemchuk",
     "Axel Sandin-Pellikka"
   ]
 }
