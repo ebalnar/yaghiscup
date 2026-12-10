@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-08T22:43:02.557846+00:00",
+  "updatedAt": "2026-12-10T01:53:02.008473+00:00",
   "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
@@ -163,7 +163,7 @@
           "hits": 7.0
         },
         {
-          "goals": 1.0,
+          "goals": 2.0,
           "assists": 1.0,
           "ppp": 1.0,
           "gwg": 0.0,
@@ -236,10 +236,10 @@
         },
         {
           "goals": 3.0,
-          "assists": 3.0,
-          "ppp": 3.0,
+          "assists": 6.0,
+          "ppp": 4.0,
           "gwg": 0.0,
-          "hits": 6.0
+          "hits": 10.0
         },
         {},
         {},
@@ -343,7 +343,7 @@
           "hits": 4.0
         },
         {
-          "goals": 0.0,
+          "goals": 1.0,
           "assists": 1.0,
           "ppp": 0.0,
           "gwg": 0.0,
@@ -378,7 +378,13 @@
           "gwg": 0.0,
           "hits": 0.0
         },
-        {},
+        {
+          "goals": 0.0,
+          "assists": 0.0,
+          "ppp": 0.0,
+          "gwg": 0.0,
+          "hits": 1.0
+        },
         {},
         {},
         {},
@@ -427,8 +433,8 @@
           "shutouts": 0.0
         },
         {
-          "shots": 49.0,
-          "saves": 42.0,
+          "shots": 81.0,
+          "saves": 69.0,
           "wins": 2,
           "shutouts": 0.0
         },
@@ -463,10 +469,10 @@
         },
         {
           "goals": 1.0,
-          "assists": 1.0,
-          "ppp": 1.0,
+          "assists": 3.0,
+          "ppp": 2.0,
           "gwg": 0.0,
-          "hits": 6.0
+          "hits": 11.0
         },
         {},
         {},
@@ -502,7 +508,7 @@
           "assists": 3.0,
           "ppp": 2.0,
           "gwg": 0.0,
-          "hits": 1.0
+          "hits": 5.0
         },
         {},
         {},
@@ -534,7 +540,7 @@
           "hits": 8.0
         },
         {
-          "goals": 2.0,
+          "goals": 4.0,
           "assists": 2.0,
           "ppp": 2.0,
           "gwg": 1.0,
@@ -606,10 +612,10 @@
           "hits": 5.0
         },
         {
-          "goals": 1.0,
-          "assists": 1.0,
+          "goals": 2.0,
+          "assists": 2.0,
           "ppp": 1.0,
-          "gwg": 0.0,
+          "gwg": 1.0,
           "hits": 0.0
         },
         {},
@@ -678,9 +684,9 @@
           "hits": 7.0
         },
         {
-          "goals": 0.0,
+          "goals": 1.0,
           "assists": 2.0,
-          "ppp": 1.0,
+          "ppp": 2.0,
           "gwg": 0.0,
           "hits": 2.0
         },
@@ -754,7 +760,7 @@
           "assists": 1.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 4.0
+          "hits": 6.0
         },
         {},
         {},
@@ -820,9 +826,9 @@
           "shutouts": 0.0
         },
         {
-          "shots": 31.0,
-          "saves": 29.0,
-          "wins": 1,
+          "shots": 52.0,
+          "saves": 47.0,
+          "wins": 2,
           "shutouts": 0.0
         },
         {},
@@ -1033,7 +1039,7 @@
           "assists": 1.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 0.0
+          "hits": 1.0
         },
         {},
         {},
@@ -1168,8 +1174,8 @@
         },
         {
           "goals": 0.0,
-          "assists": 0.0,
-          "ppp": 0.0,
+          "assists": 1.0,
+          "ppp": 1.0,
           "gwg": 0.0,
           "hits": 0.0
         },
@@ -1201,8 +1207,8 @@
           "shutouts": 0.0
         },
         {
-          "shots": 44.0,
-          "saves": 40.0,
+          "shots": 71.0,
+          "saves": 63.0,
           "wins": 1,
           "shutouts": 0.0
         },
