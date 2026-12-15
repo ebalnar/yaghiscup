@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-14T02:47:54.703001+00:00",
+  "updatedAt": "2026-12-15T09:01:58.601543+00:00",
   "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
@@ -95,7 +95,7 @@
           "assists": 4.0,
           "ppp": 3.0,
           "gwg": 2.0,
-          "hits": 2.0
+          "hits": 5.0
         },
         {},
         {},
@@ -163,9 +163,9 @@
           "hits": 7.0
         },
         {
-          "goals": 2.0,
-          "assists": 1.0,
-          "ppp": 1.0,
+          "goals": 3.0,
+          "assists": 2.0,
+          "ppp": 2.0,
           "gwg": 0.0,
           "hits": 2.0
         },
@@ -199,7 +199,7 @@
           "hits": 1.0
         },
         {
-          "goals": 0.0,
+          "goals": 1.0,
           "assists": 2.0,
           "ppp": 1.0,
           "gwg": 0.0,
@@ -236,8 +236,8 @@
         },
         {
           "goals": 3.0,
-          "assists": 10.0,
-          "ppp": 5.0,
+          "assists": 12.0,
+          "ppp": 6.0,
           "gwg": 0.0,
           "hits": 12.0
         },
@@ -360,21 +360,37 @@
       "team": "Murman Advantage",
       "position": "D",
       "name": "Carter Yakemchuk",
-      "nhlTeam": "",
-      "id": null,
-      "unresolved": true,
+      "nhlTeam": "OTT",
+      "id": 8484759,
+      "unresolved": false,
       "months": [
-        {},
-        {},
-        {},
+        {
+          "goals": 1.0,
+          "assists": 2.0,
+          "ppp": 2.0,
+          "gwg": 1.0,
+          "hits": 1.0
+        },
+        {
+          "goals": 0.0,
+          "assists": 0.0,
+          "ppp": 0.0,
+          "gwg": 0.0,
+          "hits": 0.0
+        },
+        {
+          "goals": 0.0,
+          "assists": 0.0,
+          "ppp": 0.0,
+          "gwg": 0.0,
+          "hits": 1.0
+        },
         {},
         {},
         {},
         {}
       ],
-      "issues": [
-        "NHL player ID not resolved; add an ID to player-ids.json"
-      ]
+      "issues": []
     },
     {
       "team": "Murman Advantage",
@@ -452,11 +468,11 @@
           "hits": 20.0
         },
         {
-          "goals": 3.0,
-          "assists": 4.0,
-          "ppp": 4.0,
+          "goals": 4.0,
+          "assists": 5.0,
+          "ppp": 6.0,
           "gwg": 0.0,
-          "hits": 17.0
+          "hits": 19.0
         },
         {},
         {},
@@ -488,9 +504,9 @@
           "hits": 17.0
         },
         {
-          "goals": 3.0,
-          "assists": 3.0,
-          "ppp": 2.0,
+          "goals": 4.0,
+          "assists": 4.0,
+          "ppp": 3.0,
           "gwg": 0.0,
           "hits": 8.0
         },
@@ -524,11 +540,11 @@
           "hits": 8.0
         },
         {
-          "goals": 5.0,
+          "goals": 6.0,
           "assists": 4.0,
           "ppp": 3.0,
           "gwg": 1.0,
-          "hits": 3.0
+          "hits": 5.0
         },
         {},
         {},
@@ -596,9 +612,9 @@
           "hits": 5.0
         },
         {
-          "goals": 3.0,
+          "goals": 5.0,
           "assists": 4.0,
-          "ppp": 1.0,
+          "ppp": 2.0,
           "gwg": 1.0,
           "hits": 0.0
         },
@@ -744,7 +760,7 @@
           "assists": 3.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 7.0
+          "hits": 10.0
         },
         {},
         {},
@@ -846,7 +862,7 @@
         },
         {
           "goals": 2.0,
-          "assists": 3.0,
+          "assists": 4.0,
           "ppp": 1.0,
           "gwg": 0.0,
           "hits": 3.0
@@ -917,11 +933,11 @@
           "hits": 12.0
         },
         {
-          "goals": 3.0,
-          "assists": 4.0,
+          "goals": 4.0,
+          "assists": 6.0,
           "ppp": 1.0,
           "gwg": 0.0,
-          "hits": 4.0
+          "hits": 7.0
         },
         {},
         {},
@@ -954,10 +970,10 @@
         },
         {
           "goals": 0.0,
-          "assists": 1.0,
+          "assists": 2.0,
           "ppp": 0.0,
           "gwg": 0.0,
-          "hits": 11.0
+          "hits": 12.0
         },
         {},
         {},
@@ -1019,10 +1035,10 @@
           "hits": 4.0
         },
         {
-          "goals": 0.0,
-          "assists": 2.0,
-          "ppp": 0.0,
-          "gwg": 0.0,
+          "goals": 2.0,
+          "assists": 3.0,
+          "ppp": 1.0,
+          "gwg": 1.0,
           "hits": 1.0
         },
         {},
@@ -1205,7 +1221,6 @@
     }
   ],
   "missing": [
-    "Carter Yakemchuk",
     "Axel Sandin-Pellikka"
   ]
 }
