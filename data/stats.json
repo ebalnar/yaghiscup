@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-16T20:30:26.598064+00:00",
+  "updatedAt": "2026-12-17T17:27:25.343086+00:00",
   "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
@@ -80,29 +80,60 @@
           "goals": 8.0,
           "assists": 4.0,
           "ppp": 6.0,
-          "gwg": 1.0,
-          "hits": 16.0
+          "gwg": 1.0
         },
         {
           "goals": 6.0,
           "assists": 11.0,
           "ppp": 6.0,
-          "gwg": 1.0,
-          "hits": 3.0
+          "gwg": 1.0
         },
         {
-          "goals": 3.0,
-          "assists": 4.0,
-          "ppp": 3.0,
-          "gwg": 2.0,
-          "hits": 5.0
+          "goals": 4.0,
+          "assists": 5.0,
+          "ppp": 4.0,
+          "gwg": 2.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-07",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-16",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -116,29 +147,33 @@
           "goals": 1.0,
           "assists": 1.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 3.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 0.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 4.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-02",
+        "Hits missing for 2026-12-05",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -152,29 +187,62 @@
           "goals": 9.0,
           "assists": 2.0,
           "ppp": 6.0,
-          "gwg": 1.0,
-          "hits": 5.0
+          "gwg": 1.0
         },
         {
           "goals": 3.0,
           "assists": 7.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 7.0
+          "gwg": 0.0
         },
         {
-          "goals": 3.0,
+          "goals": 4.0,
           "assists": 2.0,
           "ppp": 2.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-30",
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-05",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-11",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-21",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-14",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -188,29 +256,61 @@
           "goals": 5.0,
           "assists": 6.0,
           "ppp": 5.0,
-          "gwg": 1.0,
-          "hits": 0.0
+          "gwg": 1.0
         },
         {
           "goals": 3.0,
           "assists": 4.0,
           "ppp": 2.0,
-          "gwg": 2.0,
-          "hits": 1.0
+          "gwg": 2.0
         },
         {
           "goals": 1.0,
           "assists": 2.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 0.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-09-30",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-26",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -224,29 +324,64 @@
           "goals": 5.0,
           "assists": 11.0,
           "ppp": 8.0,
-          "gwg": 1.0,
-          "hits": 6.0
+          "gwg": 1.0
         },
         {
           "goals": 7.0,
           "assists": 12.0,
           "ppp": 5.0,
-          "gwg": 0.0,
-          "hits": 12.0
+          "gwg": 0.0
         },
         {
           "goals": 3.0,
-          "assists": 12.0,
+          "assists": 13.0,
           "ppp": 6.0,
-          "gwg": 0.0,
-          "hits": 12.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-09",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-14",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -260,29 +395,60 @@
           "goals": 4.0,
           "assists": 2.0,
           "ppp": 1.0,
-          "gwg": 1.0,
-          "hits": 31.0
+          "gwg": 1.0
         },
         {
           "goals": 3.0,
           "assists": 3.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 27.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
           "assists": 1.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 12.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-18",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-07",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -296,29 +462,59 @@
           "goals": 4.0,
           "assists": 3.0,
           "ppp": 2.0,
-          "gwg": 0.0,
-          "hits": 12.0
+          "gwg": 0.0
         },
         {
           "goals": 4.0,
           "assists": 8.0,
           "ppp": 6.0,
-          "gwg": 1.0,
-          "hits": 17.0
+          "gwg": 1.0
         },
         {
           "goals": 6.0,
           "assists": 7.0,
           "ppp": 5.0,
-          "gwg": 1.0,
-          "hits": 3.0
+          "gwg": 1.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-07",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-11",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-14",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-07",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -332,29 +528,63 @@
           "goals": 0.0,
           "assists": 5.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 5.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
           "assists": 7.0,
           "ppp": 3.0,
-          "gwg": 1.0,
-          "hits": 4.0
+          "gwg": 1.0
         },
         {
           "goals": 1.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 1.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-18",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-26",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-10-30",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -368,29 +598,44 @@
           "goals": 1.0,
           "assists": 2.0,
           "ppp": 2.0,
-          "gwg": 1.0,
-          "hits": 1.0
+          "gwg": 1.0
         },
         {
           "goals": 0.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 0.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 1.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-05",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-12",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-21",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-12-08",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Murman Advantage",
@@ -443,7 +688,9 @@
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Goalie summary report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -457,29 +704,63 @@
           "goals": 2.0,
           "assists": 7.0,
           "ppp": 2.0,
-          "gwg": 0.0,
-          "hits": 10.0
+          "gwg": 0.0
         },
         {
           "goals": 1.0,
           "assists": 5.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 20.0
+          "gwg": 0.0
         },
         {
           "goals": 4.0,
           "assists": 5.0,
           "ppp": 6.0,
-          "gwg": 0.0,
-          "hits": 19.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-14",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-23",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-16",
+        "Hits missing for 2026-11-18",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-02",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-14",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -493,29 +774,63 @@
           "goals": 4.0,
           "assists": 5.0,
           "ppp": 6.0,
-          "gwg": 0.0,
-          "hits": 11.0
+          "gwg": 0.0
         },
         {
           "goals": 20.0,
           "assists": 4.0,
           "ppp": 12.0,
-          "gwg": 5.0,
-          "hits": 17.0
+          "gwg": 5.0
         },
         {
-          "goals": 4.0,
+          "goals": 5.0,
           "assists": 4.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 8.0
+          "gwg": 1.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-07",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-16",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -529,29 +844,60 @@
           "goals": 8.0,
           "assists": 3.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 9.0
+          "gwg": 0.0
         },
         {
           "goals": 6.0,
           "assists": 3.0,
           "ppp": 2.0,
-          "gwg": 2.0,
-          "hits": 8.0
+          "gwg": 2.0
         },
         {
           "goals": 6.0,
           "assists": 4.0,
           "ppp": 3.0,
-          "gwg": 1.0,
-          "hits": 6.0
+          "gwg": 1.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-22",
+        "Hits missing for 2026-12-02",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -565,29 +911,59 @@
           "goals": 4.0,
           "assists": 4.0,
           "ppp": 2.0,
-          "gwg": 0.0,
-          "hits": 21.0
+          "gwg": 0.0
         },
         {
           "goals": 6.0,
           "assists": 8.0,
           "ppp": 7.0,
-          "gwg": 0.0,
-          "hits": 15.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
           "assists": 4.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 10.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-07",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-11",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-14",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-07",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -601,29 +977,66 @@
           "goals": 6.0,
           "assists": 4.0,
           "ppp": 4.0,
-          "gwg": 0.0,
-          "hits": 6.0
+          "gwg": 0.0
         },
         {
           "goals": 3.0,
           "assists": 7.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 5.0
+          "gwg": 0.0
         },
         {
-          "goals": 5.0,
+          "goals": 6.0,
           "assists": 4.0,
           "ppp": 2.0,
-          "gwg": 1.0,
-          "hits": 0.0
+          "gwg": 1.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-05",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-09",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-14",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -637,29 +1050,61 @@
           "goals": 3.0,
           "assists": 5.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 12.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
           "assists": 4.0,
           "ppp": 0.0,
-          "gwg": 1.0,
-          "hits": 10.0
+          "gwg": 1.0
         },
         {
           "goals": 2.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-23",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-29",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -673,29 +1118,63 @@
           "goals": 3.0,
           "assists": 10.0,
           "ppp": 2.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
           "assists": 9.0,
           "ppp": 4.0,
-          "gwg": 1.0,
-          "hits": 7.0
+          "gwg": 1.0
         },
         {
           "goals": 1.0,
           "assists": 7.0,
           "ppp": 4.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-14",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-23",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-16",
+        "Hits missing for 2026-11-18",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-02",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-14",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -709,29 +1188,61 @@
           "goals": 1.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 1.0,
-          "hits": 26.0
+          "gwg": 1.0
         },
         {
           "goals": 0.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 18.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 1.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 5.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-23",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-22",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-29",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-12",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -745,29 +1256,62 @@
           "goals": 0.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 18.0
+          "gwg": 0.0
         },
         {
           "goals": 1.0,
           "assists": 1.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 8.0
+          "gwg": 0.0
         },
         {
           "goals": 1.0,
           "assists": 3.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 10.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-05",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-09",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-14",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -781,29 +1325,60 @@
           "goals": 0.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 1.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
           "assists": 6.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 10.0
+          "gwg": 0.0
         },
         {
           "goals": 1.0,
           "assists": 0.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-07",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-16",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "The Golden(berg) Goons",
@@ -836,7 +1411,9 @@
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Goalie summary report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -850,29 +1427,60 @@
           "goals": 7.0,
           "assists": 8.0,
           "ppp": 8.0,
-          "gwg": 1.0,
-          "hits": 18.0
+          "gwg": 1.0
         },
         {
           "goals": 8.0,
           "assists": 8.0,
           "ppp": 7.0,
-          "gwg": 1.0,
-          "hits": 17.0
+          "gwg": 1.0
         },
         {
           "goals": 2.0,
           "assists": 4.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 3.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-16",
+        "Hits missing for 2026-11-18",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-02",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-14",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -886,29 +1494,61 @@
           "goals": 3.0,
           "assists": 3.0,
           "ppp": 3.0,
-          "gwg": 0.0,
-          "hits": 22.0
+          "gwg": 0.0
         },
         {
           "goals": 1.0,
           "assists": 4.0,
           "ppp": 3.0,
-          "gwg": 1.0,
-          "hits": 25.0
+          "gwg": 1.0
         },
         {
           "goals": 0.0,
-          "assists": 0.0,
+          "assists": 1.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 4.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-30",
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-05",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-11",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-21",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -922,29 +1562,60 @@
           "goals": 2.0,
           "assists": 11.0,
           "ppp": 3.0,
-          "gwg": 1.0,
-          "hits": 17.0
+          "gwg": 1.0
         },
         {
           "goals": 3.0,
           "assists": 7.0,
           "ppp": 1.0,
-          "gwg": 1.0,
-          "hits": 12.0
+          "gwg": 1.0
         },
         {
           "goals": 4.0,
           "assists": 6.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 10.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-12",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-21",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-22",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-14",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -958,29 +1629,63 @@
           "goals": 6.0,
           "assists": 8.0,
           "ppp": 1.0,
-          "gwg": 2.0,
-          "hits": 13.0
+          "gwg": 2.0
         },
         {
           "goals": 3.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 24.0
+          "gwg": 0.0
         },
         {
           "goals": 1.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 15.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-09-30",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-26",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-11-30",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-09",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -994,15 +1699,13 @@
           "goals": 4.0,
           "assists": 5.0,
           "ppp": 4.0,
-          "gwg": 0.0,
-          "hits": 4.0
+          "gwg": 0.0
         },
         {
           "goals": 3.0,
           "assists": 6.0,
           "ppp": 2.0,
-          "gwg": 0.0,
-          "hits": 8.0
+          "gwg": 0.0
         },
         {},
         {},
@@ -1010,7 +1713,24 @@
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-23",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -1024,29 +1744,59 @@
           "goals": 4.0,
           "assists": 14.0,
           "ppp": 12.0,
-          "gwg": 1.0,
-          "hits": 2.0
+          "gwg": 1.0
         },
         {
           "goals": 3.0,
           "assists": 8.0,
           "ppp": 6.0,
-          "gwg": 0.0,
-          "hits": 4.0
+          "gwg": 0.0
         },
         {
           "goals": 2.0,
-          "assists": 3.0,
-          "ppp": 1.0,
-          "gwg": 1.0,
-          "hits": 1.0
+          "assists": 4.0,
+          "ppp": 2.0,
+          "gwg": 1.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-02",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-07",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-16",
+        "Hits missing for 2026-10-19",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-11-01",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-06",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -1060,29 +1810,62 @@
           "goals": 4.0,
           "assists": 10.0,
           "ppp": 4.0,
-          "gwg": 1.0,
-          "hits": 10.0
+          "gwg": 1.0
         },
         {
           "goals": 5.0,
           "assists": 7.0,
           "ppp": 3.0,
-          "gwg": 1.0,
-          "hits": 7.0
+          "gwg": 1.0
         },
         {
           "goals": 0.0,
-          "assists": 2.0,
+          "assists": 3.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 5.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-30",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-06",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-04",
+        "Hits missing for 2026-12-07",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-16",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -1096,29 +1879,56 @@
           "goals": 4.0,
           "assists": 1.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 3.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 2.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 3.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 1.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-09",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-18",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-10",
+        "Hits missing for 2026-11-12",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-07",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-12",
+        "Hits missing for 2026-12-13",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -1132,15 +1942,13 @@
           "goals": 0.0,
           "assists": 4.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 2.0
+          "gwg": 0.0
         },
         {
           "goals": 3.0,
           "assists": 3.0,
           "ppp": 0.0,
-          "gwg": 0.0,
-          "hits": 7.0
+          "gwg": 0.0
         },
         {},
         {},
@@ -1148,7 +1956,38 @@
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-09-29",
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-11",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-17",
+        "Hits missing for 2026-10-20",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-25",
+        "Hits missing for 2026-10-27",
+        "Hits missing for 2026-10-29",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-03",
+        "Hits missing for 2026-11-05",
+        "Hits missing for 2026-11-07",
+        "Hits missing for 2026-11-09",
+        "Hits missing for 2026-11-13",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-16",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-22",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-29",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -1162,29 +2001,63 @@
           "goals": 1.0,
           "assists": 4.0,
           "ppp": 4.0,
-          "gwg": 1.0,
-          "hits": 6.0
+          "gwg": 1.0
         },
         {
           "goals": 1.0,
           "assists": 5.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 0.0
+          "gwg": 0.0
         },
         {
           "goals": 0.0,
           "assists": 2.0,
           "ppp": 1.0,
-          "gwg": 0.0,
-          "hits": 0.0
+          "gwg": 0.0
         },
         {},
         {},
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Hits missing for 2026-10-01",
+        "Hits missing for 2026-10-03",
+        "Hits missing for 2026-10-04",
+        "Hits missing for 2026-10-08",
+        "Hits missing for 2026-10-10",
+        "Hits missing for 2026-10-13",
+        "Hits missing for 2026-10-15",
+        "Hits missing for 2026-10-18",
+        "Hits missing for 2026-10-22",
+        "Hits missing for 2026-10-24",
+        "Hits missing for 2026-10-26",
+        "Hits missing for 2026-10-28",
+        "Hits missing for 2026-10-30",
+        "Hits missing for 2026-10-31",
+        "Hits missing for 2026-11-02",
+        "Hits missing for 2026-11-04",
+        "Hits missing for 2026-11-06",
+        "Hits missing for 2026-11-08",
+        "Hits missing for 2026-11-11",
+        "Hits missing for 2026-11-14",
+        "Hits missing for 2026-11-15",
+        "Hits missing for 2026-11-17",
+        "Hits missing for 2026-11-19",
+        "Hits missing for 2026-11-21",
+        "Hits missing for 2026-11-23",
+        "Hits missing for 2026-11-25",
+        "Hits missing for 2026-11-27",
+        "Hits missing for 2026-11-28",
+        "Hits missing for 2026-12-01",
+        "Hits missing for 2026-12-03",
+        "Hits missing for 2026-12-05",
+        "Hits missing for 2026-12-08",
+        "Hits missing for 2026-12-10",
+        "Hits missing for 2026-12-11",
+        "Hits missing for 2026-12-15",
+        "Hits report unavailable: HTTP Error 400: Bad Request"
+      ]
     },
     {
       "team": "Balnar McPuckface",
@@ -1217,7 +2090,9 @@
         {},
         {}
       ],
-      "issues": []
+      "issues": [
+        "Goalie summary report unavailable: HTTP Error 400: Bad Request"
+      ]
     }
   ],
   "missing": [
