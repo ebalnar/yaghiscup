@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-17T17:27:25.343086+00:00",
+  "updatedAt": "2026-12-18T17:03:27.317037+00:00",
   "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
@@ -309,6 +309,7 @@
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-13",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -447,6 +448,7 @@
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-13",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -513,6 +515,7 @@
         "Hits missing for 2026-12-10",
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -583,6 +586,7 @@
         "Hits missing for 2026-12-10",
         "Hits missing for 2026-12-11",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -896,6 +900,7 @@
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-13",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -962,6 +967,7 @@
         "Hits missing for 2026-12-10",
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1401,8 +1407,8 @@
           "shutouts": 0.0
         },
         {
-          "shots": 75.0,
-          "saves": 69.0,
+          "shots": 120.0,
+          "saves": 111.0,
           "wins": 3,
           "shutouts": 0.0
         },
@@ -1436,10 +1442,10 @@
           "gwg": 1.0
         },
         {
-          "goals": 2.0,
+          "goals": 3.0,
           "assists": 4.0,
-          "ppp": 1.0,
-          "gwg": 0.0
+          "ppp": 2.0,
+          "gwg": 1.0
         },
         {},
         {},
@@ -1479,6 +1485,7 @@
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-14",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1684,6 +1691,7 @@
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-13",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1927,6 +1935,7 @@
         "Hits missing for 2026-12-12",
         "Hits missing for 2026-12-13",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -2056,6 +2065,7 @@
         "Hits missing for 2026-12-10",
         "Hits missing for 2026-12-11",
         "Hits missing for 2026-12-15",
+        "Hits missing for 2026-12-17",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
