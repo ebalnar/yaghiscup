@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-29T19:22:14.387316+00:00",
+  "updatedAt": "2026-12-30T23:27:24.068910+00:00",
   "completedThrough": 1,
   "roster": {
     "Murman Advantage": {
@@ -90,7 +90,7 @@
         },
         {
           "goals": 4.0,
-          "assists": 7.0,
+          "assists": 8.0,
           "ppp": 5.0,
           "gwg": 2.0
         },
@@ -136,6 +136,7 @@
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -201,7 +202,7 @@
         },
         {
           "goals": 4.0,
-          "assists": 2.0,
+          "assists": 3.0,
           "ppp": 2.0,
           "gwg": 0.0
         },
@@ -248,6 +249,7 @@
         "Hits missing for 2026-12-18",
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -272,9 +274,9 @@
           "gwg": 2.0
         },
         {
-          "goals": 1.0,
-          "assists": 2.0,
-          "ppp": 1.0,
+          "goals": 2.0,
+          "assists": 3.0,
+          "ppp": 2.0,
           "gwg": 0.0
         },
         {},
@@ -321,6 +323,7 @@
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -346,7 +349,7 @@
         },
         {
           "goals": 5.0,
-          "assists": 17.0,
+          "assists": 18.0,
           "ppp": 8.0,
           "gwg": 0.0
         },
@@ -396,6 +399,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-28",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -466,6 +470,7 @@
         "Hits missing for 2026-12-17",
         "Hits missing for 2026-12-19",
         "Hits missing for 2026-12-21",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -561,8 +566,8 @@
           "gwg": 1.0
         },
         {
-          "goals": 2.0,
-          "assists": 3.0,
+          "goals": 3.0,
+          "assists": 4.0,
           "ppp": 1.0,
           "gwg": 0.0
         },
@@ -611,6 +616,7 @@
         "Hits missing for 2026-12-19",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -618,51 +624,20 @@
       "team": "Murman Advantage",
       "position": "D",
       "name": "Carter Yakemchuk",
-      "nhlTeam": "OTT",
-      "id": 8484759,
-      "unresolved": false,
+      "nhlTeam": "",
+      "id": null,
+      "unresolved": true,
       "months": [
-        {
-          "goals": 1.0,
-          "assists": 2.0,
-          "ppp": 2.0,
-          "gwg": 1.0
-        },
-        {
-          "goals": 0.0,
-          "assists": 0.0,
-          "ppp": 0.0,
-          "gwg": 0.0
-        },
-        {
-          "goals": 0.0,
-          "assists": 0.0,
-          "ppp": 0.0,
-          "gwg": 0.0
-        },
+        {},
+        {},
+        {},
         {},
         {},
         {},
         {}
       ],
       "issues": [
-        "Hits missing for 2026-10-03",
-        "Hits missing for 2026-10-05",
-        "Hits missing for 2026-10-06",
-        "Hits missing for 2026-10-08",
-        "Hits missing for 2026-10-10",
-        "Hits missing for 2026-10-12",
-        "Hits missing for 2026-10-13",
-        "Hits missing for 2026-10-15",
-        "Hits missing for 2026-10-17",
-        "Hits missing for 2026-10-21",
-        "Hits missing for 2026-10-22",
-        "Hits missing for 2026-10-24",
-        "Hits missing for 2026-10-27",
-        "Hits missing for 2026-11-04",
-        "Hits missing for 2026-11-14",
-        "Hits missing for 2026-12-08",
-        "Hits report unavailable: HTTP Error 400: Bad Request"
+        "NHL player ID not resolved; add an ID to player-ids.json"
       ]
     },
     {
@@ -865,6 +840,7 @@
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -890,7 +866,7 @@
         },
         {
           "goals": 7.0,
-          "assists": 6.0,
+          "assists": 7.0,
           "ppp": 6.0,
           "gwg": 1.0
         },
@@ -937,6 +913,7 @@
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1032,7 +1009,7 @@
           "gwg": 0.0
         },
         {
-          "goals": 9.0,
+          "goals": 10.0,
           "assists": 6.0,
           "ppp": 4.0,
           "gwg": 1.0
@@ -1085,6 +1062,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-28",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1156,6 +1134,7 @@
         "Hits missing for 2026-12-18",
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1180,9 +1159,9 @@
           "gwg": 1.0
         },
         {
-          "goals": 1.0,
+          "goals": 2.0,
           "assists": 14.0,
-          "ppp": 4.0,
+          "ppp": 5.0,
           "gwg": 0.0
         },
         {},
@@ -1231,6 +1210,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1302,6 +1282,7 @@
         "Hits missing for 2026-12-18",
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1375,6 +1356,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-28",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1446,6 +1428,7 @@
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1470,8 +1453,8 @@
           "shutouts": 0.0
         },
         {
-          "shots": 141.0,
-          "saves": 128.0,
+          "shots": 172.0,
+          "saves": 153.0,
           "wins": 3,
           "shutouts": 0.0
         },
@@ -1505,8 +1488,8 @@
           "gwg": 1.0
         },
         {
-          "goals": 3.0,
-          "assists": 5.0,
+          "goals": 4.0,
+          "assists": 6.0,
           "ppp": 2.0,
           "gwg": 1.0
         },
@@ -1551,6 +1534,7 @@
         "Hits missing for 2026-12-17",
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-26",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1623,6 +1607,7 @@
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1719,7 +1704,7 @@
           "gwg": 0.0
         },
         {
-          "goals": 1.0,
+          "goals": 3.0,
           "assists": 3.0,
           "ppp": 0.0,
           "gwg": 0.0
@@ -1770,6 +1755,7 @@
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1885,6 +1871,7 @@
         "Hits missing for 2026-12-20",
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1984,7 +1971,7 @@
         },
         {
           "goals": 1.0,
-          "assists": 4.0,
+          "assists": 5.0,
           "ppp": 0.0,
           "gwg": 0.0
         },
@@ -2028,6 +2015,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-27",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -2158,6 +2146,7 @@
         "Hits missing for 2026-12-11",
         "Hits missing for 2026-12-15",
         "Hits missing for 2026-12-17",
+        "Hits missing for 2026-12-29",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -2198,6 +2187,7 @@
     }
   ],
   "missing": [
+    "Carter Yakemchuk",
     "Axel Sandin-Pellikka"
   ]
 }
