@@ -1,7 +1,7 @@
 {
   "season": "20262027",
-  "updatedAt": "2026-12-31T19:14:33.376847+00:00",
-  "completedThrough": 1,
+  "updatedAt": "2027-01-01T19:13:46.279356+00:00",
+  "completedThrough": 2,
   "roster": {
     "Murman Advantage": {
       "W": [
@@ -426,7 +426,7 @@
         },
         {
           "goals": 5.0,
-          "assists": 1.0,
+          "assists": 2.0,
           "ppp": 1.0,
           "gwg": 1.0
         },
@@ -472,6 +472,7 @@
         "Hits missing for 2026-12-19",
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -496,7 +497,7 @@
           "gwg": 1.0
         },
         {
-          "goals": 6.0,
+          "goals": 7.0,
           "assists": 10.0,
           "ppp": 8.0,
           "gwg": 1.0
@@ -544,6 +545,7 @@
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-28",
         "Hits missing for 2026-12-30",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -569,7 +571,7 @@
         },
         {
           "goals": 3.0,
-          "assists": 4.0,
+          "assists": 5.0,
           "ppp": 1.0,
           "gwg": 0.0
         },
@@ -619,6 +621,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -868,8 +871,8 @@
         },
         {
           "goals": 7.0,
-          "assists": 7.0,
-          "ppp": 6.0,
+          "assists": 8.0,
+          "ppp": 7.0,
           "gwg": 1.0
         },
         {},
@@ -916,6 +919,7 @@
         "Hits missing for 2026-12-22",
         "Hits missing for 2026-12-27",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -941,7 +945,7 @@
         },
         {
           "goals": 4.0,
-          "assists": 5.0,
+          "assists": 6.0,
           "ppp": 3.0,
           "gwg": 1.0
         },
@@ -988,6 +992,7 @@
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-28",
         "Hits missing for 2026-12-30",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1162,10 +1167,10 @@
           "gwg": 1.0
         },
         {
-          "goals": 2.0,
-          "assists": 14.0,
-          "ppp": 5.0,
-          "gwg": 0.0
+          "goals": 3.0,
+          "assists": 15.0,
+          "ppp": 6.0,
+          "gwg": 1.0
         },
         {},
         {},
@@ -1214,6 +1219,7 @@
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-27",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -1492,7 +1498,7 @@
         },
         {
           "goals": 4.0,
-          "assists": 6.0,
+          "assists": 7.0,
           "ppp": 2.0,
           "gwg": 1.0
         },
@@ -1538,6 +1544,7 @@
         "Hits missing for 2026-12-21",
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -2022,6 +2029,7 @@
         "Hits missing for 2026-12-26",
         "Hits missing for 2026-12-27",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -2153,6 +2161,7 @@
         "Hits missing for 2026-12-15",
         "Hits missing for 2026-12-17",
         "Hits missing for 2026-12-29",
+        "Hits missing for 2026-12-31",
         "Hits report unavailable: HTTP Error 400: Bad Request"
       ]
     },
@@ -2177,9 +2186,9 @@
           "shutouts": 0.0
         },
         {
-          "shots": 188.0,
-          "saves": 167.0,
-          "wins": 3,
+          "shots": 213.0,
+          "saves": 191.0,
+          "wins": 4,
           "shutouts": 0.0
         },
         {},
